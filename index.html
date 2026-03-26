@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sistem Penghitung Indeks Massa Tubuh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Sistem Penghitung Indeks Massa Tubuh</h1>
+    <p class="subtitle">Masukkan data untuk mengetahui nilai BMI</p>
+
+    <div class="input-group">
+        <input type="number" id="berat" placeholder="Berat badan (kg)">
+        <input type="number" id="tinggi" placeholder="Tinggi badan (cm)">
+    </div>
+
+    <button onclick="hitungBMI()">Hitung</button>
+    <button class="reset" onclick="resetForm()">Reset</button>
+
+    <div class="result">
+        <h2>Nilai BMI</h2>
+        <div id="hasil">0</div>
+        <p id="kategori">Kategori: -</p>
+
+        <div class="progress">
+            <div id="bar"></div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

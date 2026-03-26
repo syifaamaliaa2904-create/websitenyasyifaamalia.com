@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background gradient */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    background: linear-gradient(135deg, #4facfe, #00c6ff, #6a11cb);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Animasi gradient */
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* ===================== */
+/* ICON BACKGROUND KECIL */
+/* ===================== */
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        url("https://cdn-icons-png.flaticon.com/512/2965/2965567.png"),
+        url("https://cdn-icons-png.flaticon.com/512/3774/3774299.png"),
+        url("https://cdn-icons-png.flaticon.com/512/4320/4320337.png");
+    background-repeat: repeat;
+    background-size: 40px 40px;
+    opacity: 0.08;
+    animation: movePattern 30s linear infinite;
+}
+
+/* Gerakan pelan */
+@keyframes movePattern {
+    0% { background-position: 0 0; }
+    100% { background-position: 200px 200px; }
+}
+
+/* ===================== */
+/* CONTAINER */
+/* ===================== */
+.container {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.2);
+    padding: 35px 30px;
+    border-radius: 16px;
+    width: 360px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    animation: fadeIn 0.8s ease;
+    position: relative;
+    z-index: 1;
+}
+
+/* Animasi masuk */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Judul */
+h1 {
+    font-size: 20px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+/* Subjudul */
+.subtitle {
+    font-size: 13px;
+    margin-bottom: 18px;
+    opacity: 0.85;
+}
+
+/* ===================== */
+/* INPUT */
+/* ===================== */
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    margin: 7px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.25);
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    background: rgba(255,255,255,0.35);
+    box-shadow: 0 0 6px rgba(255,255,255,0.5);
+}
+
+input::placeholder {
+    color: #f0f0f0;
+}
+
+/* ===================== */
+/* BUTTON */
+/* ===================== */
+button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+.reset {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+/* ===================== */
+/* HASIL */
+/* ===================== */
+.result {
+    margin-top: 18px;
+}
+
+#hasil {
+    font-size: 34px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+#kategori {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+/* Progress */
+.progress {
+    margin-top: 10px;
+    width: 100%;
+    height: 7px;
+    background: rgba(255,255,255,0.25);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+#bar {
+    height: 100%;
+    width: 0%;
+    background: #00ffcc;
+    transition: 0.4s ease;
+}
